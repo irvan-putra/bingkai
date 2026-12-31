@@ -44,6 +44,32 @@ second one.
 
 AGPL-3.0 (see [LICENSE](LICENSE)).
 
+## Roadmap
+
+Open work, grouped by area. Each line is one issue and the issue holds the detail.
+
+**The browser**
+
+- [Browser shell: a WebView browser with tabs and an address bar](https://github.com/irvan-putra/bingkai/issues/1)
+- [Mail: an IMAP/SMTP account, a mailbox and compose](https://github.com/irvan-putra/bingkai/issues/2)
+- [Mailto: links open the app's own compose window](https://github.com/irvan-putra/bingkai/issues/3)
+- [DeltaChat: chat over mail, in the same app](https://github.com/irvan-putra/bingkai/issues/4)
+
+**Feeds and podcasts**
+
+- [Feeds: an RSS/Atom reader with discovery from the page](https://github.com/irvan-putra/bingkai/issues/5)
+- [Podcasts: the same feed, with a player](https://github.com/irvan-putra/bingkai/issues/6)
+- [A subscribe affordance: the page declares its list, the browser offers it](https://github.com/irvan-putra/bingkai/issues/7)
+
+**One store**
+
+- [One local store for mail, feeds and episodes](https://github.com/irvan-putra/bingkai/issues/8)
+
+**Checks**
+
+- [Checks: the cetakan check suite from the first commit](https://github.com/irvan-putra/bingkai/issues/9)
+
+
 ---
 
 Built with AI assistance. Not everything by Irvan.
